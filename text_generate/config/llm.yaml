@@ -1,0 +1,10 @@
+# LLM local qua Ollama. Mọi nội dung S&I chỉ được gửi tới endpoint local này (PIPELINE §1.1).
+host: http://localhost:11434
+model: qwen2.5:14b-instruct     # v2: 14B giữ độ dài và tách band tốt hơn hẳn 7B (xem reports/)
+options:
+  temperature: 0.8
+  top_p: 0.95
+  num_ctx: 4096
+  num_predict: 400
+timeout_s: 180
+base_seed: 1234

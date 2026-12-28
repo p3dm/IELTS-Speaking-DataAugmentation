@@ -1,0 +1,21 @@
+# 4c — chèn hiện tượng nói không trôi chảy vào lớp fluent (code, không gọi LLM).
+# Tỉ lệ KHÔNG đặt ở đây: mỗi mẫu mượn bộ tỉ lệ của 1 câu thật cùng band trong S&I Train ("donor"),
+# đo bằng si_prep/text_stats.features() → giữ tương quan giữa các tỉ lệ và độ phân tán thật giữa người nói.
+# [BẢO TRÌ] Các lựa chọn cách chèn nằm ở đây; thuật toán ở disfluent_4c.py (hàm plan_events / build_items).
+
+donor_source: data/interim/si_train_P1.jsonl      # S0 output — chỉ Train (PIPELINE §1.2)
+
+# Lặp: lặp 1 từ, đánh dấu từ đứng trước (kiểu S&I: "THE* THE").
+# Ưu tiên hư từ với xác suất = func_rep_share của donor (không có thì dùng giá trị dưới).
+default_func_rep_share: 0.75
+
+# Bắt đầu lại: chèn 1–2 từ bị bỏ dở (mark disfluency) khác từ ngay sau.
+restart_len: [1, 2]
+restart_at_su_start: 0.5                         # xác suất đặt ở đầu câu
+restart_starters: [I, IT, THE, MY, WE, THEY, AND, BUT, SO, BECAUSE, THAT, THIS, THERE, WHEN, IF, YOU]
+
+# Từ bị cắt (mark partial): 1–3 chữ cái đầu của từ ngay sau, chỉ với từ dài ≥ 3 chữ cái.
+partial_letters: [1, 3]
+
+# Ấp úng: đầu câu với xác suất = hes_su_initial_share của donor (không có thì dùng giá trị dưới).
+default_hes_initial_share: 0.2

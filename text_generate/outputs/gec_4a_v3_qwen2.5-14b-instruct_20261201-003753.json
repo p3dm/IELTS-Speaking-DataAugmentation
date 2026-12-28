@@ -1,0 +1,3494 @@
+{
+    "ref-type": "transcription",
+    "files": [
+        {
+            "File-id": "SYN25E-00001-P10001",
+            "Transcript": [
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "LESS"
+                },
+                {
+                    "word": "NOW"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "BEFORE"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "DID"
+                },
+                {
+                    "word": "IT"
+                },
+                {
+                    "word": "EVERY"
+                },
+                {
+                    "word": "DAY"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "YESTERDAY"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "BOUGHT"
+                },
+                {
+                    "word": "SOME"
+                },
+                {
+                    "word": "FRUIT"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "NEED"
+                },
+                {
+                    "word": "MANY"
+                },
+                {
+                    "word": "THINGS"
+                },
+                {
+                    "word": "FOR"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "SHOP"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00002-P10001",
+            "Transcript": [
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "TWICE"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "MONTH"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "BUY"
+                },
+                {
+                    "word": "FOOD"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "CLOTHES"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "FRIEND"
+                },
+                {
+                    "word": "GOES"
+                },
+                {
+                    "word": "WITH"
+                },
+                {
+                    "word": "ME"
+                },
+                {
+                    "word": "SOMETIMES"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "WE"
+                },
+                {
+                    "word": "LIKE"
+                },
+                {
+                    "word": "BIG"
+                },
+                {
+                    "word": "SUPERMARKETS"
+                },
+                {
+                    "word": "THERE"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00003-P10001",
+            "Transcript": [
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "ONCE"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "WEEK"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "BUY"
+                },
+                {
+                    "word": "FOOD"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "CLOTHES"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "MARKET"
+                },
+                {
+                    "word": "IS"
+                },
+                {
+                    "word": "FAR"
+                },
+                {
+                    "word": "BUT"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "WALK"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00004-P10001",
+            "Transcript": [
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "ONCE"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "WEEK"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "BUY"
+                },
+                {
+                    "word": "FOOD"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "CLOTHES"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "FRIENDS"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "MARKET"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "IT"
+                },
+                {
+                    "word": "IS"
+                },
+                {
+                    "word": "NEAR"
+                },
+                {
+                    "word": "OUR"
+                },
+                {
+                    "word": "FLAT"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "CHEAP"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00005-P10001",
+            "Transcript": [
+                {
+                    "word": "IT"
+                },
+                {
+                    "word": "DEPENDS"
+                },
+                {
+                    "word": "ON"
+                },
+                {
+                    "word": "WHAT"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "NEED"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "SOMETIMES"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "EVERY"
+                },
+                {
+                    "word": "WEEK"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "SOMETIMES"
+                },
+                {
+                    "word": "TWO"
+                },
+                {
+                    "word": "WEEKS"
+                },
+                {
+                    "word": "BECAUSE"
+                },
+                {
+                    "word": "BUSY"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "BUY"
+                },
+                {
+                    "word": "FOOD"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "CLOTHES"
+                },
+                {
+                    "word": "MOSTLY"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "PARENTS"
+                },
+                {
+                    "word": "HELP"
+                },
+                {
+                    "word": "ME"
+                },
+                {
+                    "word": "SOMETIMES"
+                },
+                {
+                    "word": "TOO"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00006-P10001",
+            "Transcript": [
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "ONCE"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "WEEK"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "USED"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "MORE"
+                },
+                {
+                    "word": "OFTEN"
+                },
+                {
+                    "word": "WHEN"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "SHOP"
+                },
+                {
+                    "word": "WAS"
+                },
+                {
+                    "word": "BUSIER"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "NOW"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "ONLY"
+                },
+                {
+                    "word": "NEED"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "BUY"
+                },
+                {
+                    "word": "THINGS"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "USE"
+                },
+                {
+                    "word": "AT"
+                },
+                {
+                    "word": "HOME"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "LIKE"
+                },
+                {
+                    "word": "GOING"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "MARKET"
+                },
+                {
+                    "word": "NEAR"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "HOUSE"
+                },
+                {
+                    "word": "BECAUSE"
+                },
+                {
+                    "word": "IT'S"
+                },
+                {
+                    "word": "CONVENIENT"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00007-P10001",
+            "Transcript": [
+                {
+                    "word": "HMM"
+                },
+                {
+                    "word": "ACTUALLY"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "DON'T"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "VERY"
+                },
+                {
+                    "word": "OFTEN"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "PREFER"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "BUY"
+                },
+                {
+                    "word": "THINGS"
+                },
+                {
+                    "word": "ONLINE"
+                },
+                {
+                    "word": "BECAUSE"
+                },
+                {
+                    "word": "IT'S"
+                },
+                {
+                    "word": "EASIER"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "QUICKER"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "WHEN"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "NEED"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "BUY"
+                },
+                {
+                    "word": "CLOTHES"
+                },
+                {
+                    "word": "FOR"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "KIDS"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "WIFE"
+                },
+                {
+                    "word": "USUALLY"
+                },
+                {
+                    "word": "DOES"
+                },
+                {
+                    "word": "MOST"
+                },
+                {
+                    "word": "OF"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "SOMETIMES"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "WITH"
+                },
+                {
+                    "word": "HER"
+                },
+                {
+                    "word": "ON"
+                },
+                {
+                    "word": "SUNDAYS"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "WE"
+                },
+                {
+                    "word": "LIKE"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "WALK"
+                },
+                {
+                    "word": "AROUND"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "MARKET"
+                },
+                {
+                    "word": "TOGETHER"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00008-P10001",
+            "Transcript": [
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "ONCE"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "WEEK"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "BUY"
+                },
+                {
+                    "word": "FOOD"
+                },
+                {
+                    "word": "FOR"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "WEEK"
+                },
+                {
+                    "word": "AT"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "SUPERMARKET"
+                },
+                {
+                    "word": "NEAR"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "HOME"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "SOMETIMES"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "SHOP"
+                },
+                {
+                    "word": "FOR"
+                },
+                {
+                    "word": "CLOTHES"
+                },
+                {
+                    "word": "WHEN"
+                },
+                {
+                    "word": "THERE"
+                },
+                {
+                    "word": "ARE"
+                },
+                {
+                    "word": "SALES"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "LIKE"
+                },
+                {
+                    "word": "GOING"
+                },
+                {
+                    "word": "THERE"
+                },
+                {
+                    "word": "BECAUSE"
+                },
+                {
+                    "word": "IT'S"
+                },
+                {
+                    "word": "CLOSE"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "HAS"
+                },
+                {
+                    "word": "EVERYTHING"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "NEED"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00009-P10001",
+            "Transcript": [
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "ONCE"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "WEEK"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "BUY"
+                },
+                {
+                    "word": "FOOD"
+                },
+                {
+                    "word": "FOR"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "WEEK"
+                },
+                {
+                    "word": "WHEN"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "HAVE"
+                },
+                {
+                    "word": "TIME"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "SOMETIMES"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "WITH"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "MOTHER"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "WE"
+                },
+                {
+                    "word": "LIKE"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "WALK"
+                },
+                {
+                    "word": "AROUND"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "MARKET"
+                },
+                {
+                    "word": "TOGETHER"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00010-P10001",
+            "Transcript": [
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "ONCE"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "WEEK"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "USED"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "SHOP"
+                },
+                {
+                    "word": "EVERY"
+                },
+                {
+                    "word": "DAY"
+                },
+                {
+                    "word": "WHEN"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "HAD"
+                },
+                {
+                    "word": "MORE"
+                },
+                {
+                    "word": "FREE"
+                },
+                {
+                    "word": "TIME"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "NOW"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "ONLY"
+                },
+                {
+                    "word": "BUY"
+                },
+                {
+                    "word": "WHAT"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "NEED"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "SOMETIMES"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "WITH"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "FRIENDS"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "HAVE"
+                },
+                {
+                    "word": "FUN"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "IT'S"
+                },
+                {
+                    "word": "DIFFERENT"
+                },
+                {
+                    "word": "NOW"
+                },
+                {
+                    "word": "BECAUSE"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "AM"
+                },
+                {
+                    "word": "BUSIER"
+                },
+                {
+                    "word": "WITH"
+                },
+                {
+                    "word": "WORK"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00011-P10001",
+            "Transcript": [
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "ONCE"
+                },
+                {
+                    "word": "OR"
+                },
+                {
+                    "word": "TWICE"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "WEEK"
+                },
+                {
+                    "word": "USUALLY"
+                },
+                {
+                    "word": "ON"
+                },
+                {
+                    "word": "SUNDAYS"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "IT'S"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "WAY"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "RELAX"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "EXPLORE"
+                },
+                {
+                    "word": "NEW"
+                },
+                {
+                    "word": "PRODUCTS"
+                },
+                {
+                    "word": "LIKE"
+                },
+                {
+                    "word": "TRYING"
+                },
+                {
+                    "word": "OUT"
+                },
+                {
+                    "word": "DIFFERENT"
+                },
+                {
+                    "word": "SNACKS"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "FRIEND"
+                },
+                {
+                    "word": "JANE"
+                },
+                {
+                    "word": "OFTEN"
+                },
+                {
+                    "word": "JOINS"
+                },
+                {
+                    "word": "ME"
+                },
+                {
+                    "word": "SHE'S"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "BIG"
+                },
+                {
+                    "word": "FAN"
+                },
+                {
+                    "word": "OF"
+                },
+                {
+                    "word": "COSMETICS"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "WE"
+                },
+                {
+                    "word": "SOMETIMES"
+                },
+                {
+                    "word": "END"
+                },
+                {
+                    "word": "UP"
+                },
+                {
+                    "word": "SPENDING"
+                },
+                {
+                    "word": "MORE"
+                },
+                {
+                    "word": "THAN"
+                },
+                {
+                    "word": "PLANNED"
+                },
+                {
+                    "word": "BUT"
+                },
+                {
+                    "word": "IT'S"
+                },
+                {
+                    "word": "FUN"
+                },
+                {
+                    "word": "ANYWAY"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "ALSO"
+                },
+                {
+                    "word": "LIKE"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "BUY"
+                },
+                {
+                    "word": "FRESH"
+                },
+                {
+                    "word": "INGREDIENTS"
+                },
+                {
+                    "word": "FOR"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "GRANDMOTHER'S"
+                },
+                {
+                    "word": "RECIPES"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "COOKING"
+                },
+                {
+                    "word": "HELPS"
+                },
+                {
+                    "word": "ME"
+                },
+                {
+                    "word": "DESTRESS"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "IT'S"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "NICE"
+                },
+                {
+                    "word": "WAY"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "SPEND"
+                },
+                {
+                    "word": "TIME"
+                },
+                {
+                    "word": "WITH"
+                },
+                {
+                    "word": "FAMILY"
+                },
+                {
+                    "word": "TOO"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00012-P10001",
+            "Transcript": [
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "ONCE"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "WEEK"
+                },
+                {
+                    "word": "USUALLY"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "BUY"
+                },
+                {
+                    "word": "MOST"
+                },
+                {
+                    "word": "THINGS"
+                },
+                {
+                    "word": "ONLINE"
+                },
+                {
+                    "word": "BUT"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "ENJOY"
+                },
+                {
+                    "word": "WALKING"
+                },
+                {
+                    "word": "AROUND"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "LOCAL"
+                },
+                {
+                    "word": "MARKET"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "MOTHER"
+                },
+                {
+                    "word": "LIKES"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "COME"
+                },
+                {
+                    "word": "WITH"
+                },
+                {
+                    "word": "ME"
+                },
+                {
+                    "word": "BECAUSE"
+                },
+                {
+                    "word": "SHE"
+                },
+                {
+                    "word": "KNOWS"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "BEST"
+                },
+                {
+                    "word": "PLACES"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "FIND"
+                },
+                {
+                    "word": "FRESH"
+                },
+                {
+                    "word": "VEGETABLES"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "IN"
+                },
+                {
+                    "word": "PERSON"
+                },
+                {
+                    "word": "LETS"
+                },
+                {
+                    "word": "ME"
+                },
+                {
+                    "word": "PICK"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "BEST"
+                },
+                {
+                    "word": "PRODUCE"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "CHAT"
+                },
+                {
+                    "word": "WITH"
+                },
+                {
+                    "word": "SELLERS"
+                },
+                {
+                    "word": "WHICH"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "DON'T"
+                },
+                {
+                    "word": "GET"
+                },
+                {
+                    "word": "ONLINE"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00013-P10001",
+            "Transcript": [
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "ONCE"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "WEEK"
+                },
+                {
+                    "word": "USUALLY"
+                },
+                {
+                    "word": "ON"
+                },
+                {
+                    "word": "SATURDAY"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "THERE'S"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "SMALL"
+                },
+                {
+                    "word": "MARKET"
+                },
+                {
+                    "word": "NEAR"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "SHOP"
+                },
+                {
+                    "word": "WHERE"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "CAN"
+                },
+                {
+                    "word": "FIND"
+                },
+                {
+                    "word": "FRESH"
+                },
+                {
+                    "word": "FRUIT"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "VEGETABLES"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "LIKE"
+                },
+                {
+                    "word": "IT"
+                },
+                {
+                    "word": "BECAUSE"
+                },
+                {
+                    "word": "IT'S"
+                },
+                {
+                    "word": "NOT"
+                },
+                {
+                    "word": "TOO"
+                },
+                {
+                    "word": "CROWDED"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "CAN"
+                },
+                {
+                    "word": "CHAT"
+                },
+                {
+                    "word": "WITH"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "SELLERS"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "SOMETIMES"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "BUY"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "COFFEE"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "SIT"
+                },
+                {
+                    "word": "OUTSIDE"
+                },
+                {
+                    "word": "ENJOYING"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "SUN"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00014-P10001",
+            "Transcript": [
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "DON'T"
+                },
+                {
+                    "word": "SHOP"
+                },
+                {
+                    "word": "VERY"
+                },
+                {
+                    "word": "OFTEN"
+                },
+                {
+                    "word": "MAYBE"
+                },
+                {
+                    "word": "ONCE"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "MONTH"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "LAST"
+                },
+                {
+                    "word": "WEEK"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "NEEDED"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "BUY"
+                },
+                {
+                    "word": "SOME"
+                },
+                {
+                    "word": "NEW"
+                },
+                {
+                    "word": "SCRUBS"
+                },
+                {
+                    "word": "FOR"
+                },
+                {
+                    "word": "WORK"
+                },
+                {
+                    "word": "SO"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "FINALLY"
+                },
+                {
+                    "word": "WENT"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "PREFER"
+                },
+                {
+                    "word": "ORDERING"
+                },
+                {
+                    "word": "ONLINE"
+                },
+                {
+                    "word": "BECAUSE"
+                },
+                {
+                    "word": "IT"
+                },
+                {
+                    "word": "SAVES"
+                },
+                {
+                    "word": "ME"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "HASSLE"
+                },
+                {
+                    "word": "OF"
+                },
+                {
+                    "word": "GOING"
+                },
+                {
+                    "word": "OUT"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "BESIDES"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "FIND"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "EXPERIENCE"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "BIT"
+                },
+                {
+                    "word": "BORING"
+                },
+                {
+                    "word": "ESPECIALLY"
+                },
+                {
+                    "word": "ON"
+                },
+                {
+                    "word": "CROWDED"
+                },
+                {
+                    "word": "WEEKENDS"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00015-P10001",
+            "Transcript": [
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "ONCE"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "WEEK"
+                },
+                {
+                    "word": "USUALLY"
+                },
+                {
+                    "word": "SOMETIMES"
+                },
+                {
+                    "word": "MORE"
+                },
+                {
+                    "word": "IF"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "KIDS"
+                },
+                {
+                    "word": "WANT"
+                },
+                {
+                    "word": "NEW"
+                },
+                {
+                    "word": "TOYS"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "LIKE"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "BUY"
+                },
+                {
+                    "word": "FRESH"
+                },
+                {
+                    "word": "FRUITS"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "VEGETABLES"
+                },
+                {
+                    "word": "FOR"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "FAMILY"
+                },
+                {
+                    "word": "IT'S"
+                },
+                {
+                    "word": "GOOD"
+                },
+                {
+                    "word": "FOR"
+                },
+                {
+                    "word": "THEIR"
+                },
+                {
+                    "word": "HEALTH"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "WIFE"
+                },
+                {
+                    "word": "OFTEN"
+                },
+                {
+                    "word": "JOINS"
+                },
+                {
+                    "word": "ME"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "WE"
+                },
+                {
+                    "word": "ENJOY"
+                },
+                {
+                    "word": "WALKING"
+                },
+                {
+                    "word": "AROUND"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "MARKET"
+                },
+                {
+                    "word": "TOGETHER"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "IT'S"
+                },
+                {
+                    "word": "ALSO"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "CHANCE"
+                },
+                {
+                    "word": "FOR"
+                },
+                {
+                    "word": "US"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "CATCH"
+                },
+                {
+                    "word": "UP"
+                },
+                {
+                    "word": "WITH"
+                },
+                {
+                    "word": "NEIGHBORS"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "FRIENDS"
+                },
+                {
+                    "word": "WHO"
+                },
+                {
+                    "word": "ARE"
+                },
+                {
+                    "word": "THERE"
+                },
+                {
+                    "word": "TOO"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00016-P10001",
+            "Transcript": [
+                {
+                    "word": "IT"
+                },
+                {
+                    "word": "DEPENDS"
+                },
+                {
+                    "word": "ON"
+                },
+                {
+                    "word": "HOW"
+                },
+                {
+                    "word": "WELL-STOCKED"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "PANTRY"
+                },
+                {
+                    "word": "IS"
+                },
+                {
+                    "word": "REALLY"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "IF"
+                },
+                {
+                    "word": "I'M"
+                },
+                {
+                    "word": "RUNNING"
+                },
+                {
+                    "word": "LOW"
+                },
+                {
+                    "word": "ON"
+                },
+                {
+                    "word": "ESSENTIALS"
+                },
+                {
+                    "word": "LIKE"
+                },
+                {
+                    "word": "OLIVE"
+                },
+                {
+                    "word": "OIL"
+                },
+                {
+                    "word": "OR"
+                },
+                {
+                    "word": "COFFEE"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "USUALLY"
+                },
+                {
+                    "word": "MAKE"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "QUICK"
+                },
+                {
+                    "word": "TRIP"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "LOCAL"
+                },
+                {
+                    "word": "CORNER"
+                },
+                {
+                    "word": "SHOP"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "FOR"
+                },
+                {
+                    "word": "BIGGER"
+                },
+                {
+                    "word": "HAULS"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "PREFER"
+                },
+                {
+                    "word": "HITTING"
+                },
+                {
+                    "word": "UP"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "SUPERMARKET"
+                },
+                {
+                    "word": "ON"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "SATURDAY"
+                },
+                {
+                    "word": "MORNING"
+                },
+                {
+                    "word": "WHEN"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "CAN"
+                },
+                {
+                    "word": "CATCH"
+                },
+                {
+                    "word": "UP"
+                },
+                {
+                    "word": "WITH"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "FRIEND"
+                },
+                {
+                    "word": "MARIA"
+                },
+                {
+                    "word": "WHO"
+                },
+                {
+                    "word": "OFTEN"
+                },
+                {
+                    "word": "SHOPS"
+                },
+                {
+                    "word": "THERE"
+                },
+                {
+                    "word": "TOO"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "WE"
+                },
+                {
+                    "word": "LIKE"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "GRAB"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "COFFEE"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "CHAT"
+                },
+                {
+                    "word": "ABOUT"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "LATEST"
+                },
+                {
+                    "word": "LOCAL"
+                },
+                {
+                    "word": "GOSSIP"
+                },
+                {
+                    "word": "WHILE"
+                },
+                {
+                    "word": "PICKING"
+                },
+                {
+                    "word": "UP"
+                },
+                {
+                    "word": "OUR"
+                },
+                {
+                    "word": "GROCERIES"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "OVERALL"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "DON'T"
+                },
+                {
+                    "word": "FIND"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "PARTICULARLY"
+                },
+                {
+                    "word": "THRILLING"
+                },
+                {
+                    "word": "BUT"
+                },
+                {
+                    "word": "IT'S"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "NECESSARY"
+                },
+                {
+                    "word": "CHORE"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "TRY"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "KEEP"
+                },
+                {
+                    "word": "EFFICIENT"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00017-P10001",
+            "Transcript": [
+                {
+                    "word": "WELL"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "BE"
+                },
+                {
+                    "word": "HONEST"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "DON'T"
+                },
+                {
+                    "word": "SHOP"
+                },
+                {
+                    "word": "ALL"
+                },
+                {
+                    "word": "THAT"
+                },
+                {
+                    "word": "OFTEN"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "FIND"
+                },
+                {
+                    "word": "IT"
+                },
+                {
+                    "word": "RATHER"
+                },
+                {
+                    "word": "TEDIOUS"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "BE"
+                },
+                {
+                    "word": "HONEST"
+                },
+                {
+                    "word": "ESPECIALLY"
+                },
+                {
+                    "word": "WHEN"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "HAVE"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "HANDS"
+                },
+                {
+                    "word": "FULL"
+                },
+                {
+                    "word": "WITH"
+                },
+                {
+                    "word": "RUNNING"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "SHOP"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "EVERY"
+                },
+                {
+                    "word": "NOW"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "THEN"
+                },
+                {
+                    "word": "THOUGH"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "DO"
+                },
+                {
+                    "word": "MAKE"
+                },
+                {
+                    "word": "AN"
+                },
+                {
+                    "word": "EFFORT"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "VISIT"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "FEW"
+                },
+                {
+                    "word": "STORES"
+                },
+                {
+                    "word": "MOSTLY"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "CHECK"
+                },
+                {
+                    "word": "OUT"
+                },
+                {
+                    "word": "NEW"
+                },
+                {
+                    "word": "PRODUCTS"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "MAYBE"
+                },
+                {
+                    "word": "PICK"
+                },
+                {
+                    "word": "UP"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "FEW"
+                },
+                {
+                    "word": "ITEMS"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "GENUINELY"
+                },
+                {
+                    "word": "NEED"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "BIGGEST"
+                },
+                {
+                    "word": "HASSLE"
+                },
+                {
+                    "word": "FOR"
+                },
+                {
+                    "word": "ME"
+                },
+                {
+                    "word": "IS"
+                },
+                {
+                    "word": "DEALING"
+                },
+                {
+                    "word": "WITH"
+                },
+                {
+                    "word": "CROWDS"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "HATE"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "CHAOS"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "IT"
+                },
+                {
+                    "word": "STRESSES"
+                },
+                {
+                    "word": "ME"
+                },
+                {
+                    "word": "OUT"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00018-P10001",
+            "Transcript": [
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "DON'T"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "TOO"
+                },
+                {
+                    "word": "OFTEN"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "BE"
+                },
+                {
+                    "word": "HONEST"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "MUM"
+                },
+                {
+                    "word": "DOES"
+                },
+                {
+                    "word": "MOST"
+                },
+                {
+                    "word": "OF"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "WEEKLY"
+                },
+                {
+                    "word": "GROCERY"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "ONLY"
+                },
+                {
+                    "word": "POP"
+                },
+                {
+                    "word": "INTO"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "SUPERMARKET"
+                },
+                {
+                    "word": "WHEN"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "NEED"
+                },
+                {
+                    "word": "SOMETHING"
+                },
+                {
+                    "word": "SPECIFIC"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "DO"
+                },
+                {
+                    "word": "ENJOY"
+                },
+                {
+                    "word": "BROWSING"
+                },
+                {
+                    "word": "IN"
+                },
+                {
+                    "word": "BOOKSTORES"
+                },
+                {
+                    "word": "THOUGH"
+                },
+                {
+                    "word": "WHICH"
+                },
+                {
+                    "word": "IS"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "BIT"
+                },
+                {
+                    "word": "OF"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "GUILTY"
+                },
+                {
+                    "word": "PLEASURE"
+                },
+                {
+                    "word": "FOR"
+                },
+                {
+                    "word": "ME"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "USUALLY"
+                },
+                {
+                    "word": "HEAD"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "THAT"
+                },
+                {
+                    "word": "QUAINT"
+                },
+                {
+                    "word": "LITTLE"
+                },
+                {
+                    "word": "BOOKSTORE"
+                },
+                {
+                    "word": "DOWNTOWN"
+                },
+                {
+                    "word": "WHERE"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "OWNER"
+                },
+                {
+                    "word": "REMEMBERS"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "ORDER"
+                },
+                {
+                    "word": "FROM"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "LAST"
+                },
+                {
+                    "word": "TIME"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "IT'S"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "NICE"
+                },
+                {
+                    "word": "LITTLE"
+                },
+                {
+                    "word": "BREAK"
+                },
+                {
+                    "word": "FROM"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "DAILY"
+                },
+                {
+                    "word": "ROUTINE"
+                },
+                {
+                    "word": "YOU"
+                },
+                {
+                    "word": "KNOW"
+                },
+                {
+                    "tag": "speech-unit-question"
+                },
+                {
+                    "word": "SOMETIMES"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "JUST"
+                },
+                {
+                    "word": "PICK"
+                },
+                {
+                    "word": "UP"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "MAGAZINE"
+                },
+                {
+                    "word": "OR"
+                },
+                {
+                    "word": "TWO"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "CATCH"
+                },
+                {
+                    "word": "UP"
+                },
+                {
+                    "word": "ON"
+                },
+                {
+                    "word": "WHILE"
+                },
+                {
+                    "word": "I'M"
+                },
+                {
+                    "word": "AT"
+                },
+                {
+                    "word": "WORK"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00019-P10001",
+            "Transcript": [
+                {
+                    "word": "WELL"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "BE"
+                },
+                {
+                    "word": "HONEST"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "DON'T"
+                },
+                {
+                    "word": "GO"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "ALL"
+                },
+                {
+                    "word": "THAT"
+                },
+                {
+                    "word": "OFTEN"
+                },
+                {
+                    "word": "BECAUSE"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "NEAREST"
+                },
+                {
+                    "word": "STORE"
+                },
+                {
+                    "word": "IS"
+                },
+                {
+                    "word": "QUITE"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "DRIVE"
+                },
+                {
+                    "word": "FROM"
+                },
+                {
+                    "word": "WHERE"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "LIVE"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "ONLINE"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "ISN'T"
+                },
+                {
+                    "word": "AS"
+                },
+                {
+                    "word": "CONVENIENT"
+                },
+                {
+                    "word": "FOR"
+                },
+                {
+                    "word": "SOME"
+                },
+                {
+                    "word": "THINGS"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "FIND"
+                },
+                {
+                    "word": "THAT"
+                },
+                {
+                    "word": "RUNNING"
+                },
+                {
+                    "word": "OUT"
+                },
+                {
+                    "word": "OF"
+                },
+                {
+                    "word": "BASIC"
+                },
+                {
+                    "word": "SUPPLIES"
+                },
+                {
+                    "word": "CAN"
+                },
+                {
+                    "word": "BE"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "REAL"
+                },
+                {
+                    "word": "HASSLE"
+                },
+                {
+                    "word": "ESPECIALLY"
+                },
+                {
+                    "word": "WHEN"
+                },
+                {
+                    "word": "YOU'RE"
+                },
+                {
+                    "word": "USED"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "HAVING"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "LOCAL"
+                },
+                {
+                    "word": "STORE"
+                },
+                {
+                    "word": "RIGHT"
+                },
+                {
+                    "word": "AROUND"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "CORNER"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        },
+        {
+            "File-id": "SYN25E-00020-P10001",
+            "Transcript": [
+                {
+                    "word": "LATELY"
+                },
+                {
+                    "word": "I'VE"
+                },
+                {
+                    "word": "FOUND"
+                },
+                {
+                    "word": "MYSELF"
+                },
+                {
+                    "word": "GOING"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "LESS"
+                },
+                {
+                    "word": "OFTEN"
+                },
+                {
+                    "word": "THAN"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "USED"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "MAINLY"
+                },
+                {
+                    "word": "BECAUSE"
+                },
+                {
+                    "word": "ONLINE"
+                },
+                {
+                    "word": "DELIVERY"
+                },
+                {
+                    "word": "IS"
+                },
+                {
+                    "word": "JUST"
+                },
+                {
+                    "word": "SO"
+                },
+                {
+                    "word": "CONVENIENT"
+                },
+                {
+                    "word": "THESE"
+                },
+                {
+                    "word": "DAYS"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "THERE'S"
+                },
+                {
+                    "word": "ONE"
+                },
+                {
+                    "word": "SMALL"
+                },
+                {
+                    "word": "ISSUE"
+                },
+                {
+                    "word": "THOUGH"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "SOMETIMES"
+                },
+                {
+                    "word": "END"
+                },
+                {
+                    "word": "UP"
+                },
+                {
+                    "word": "ORDERING"
+                },
+                {
+                    "word": "TOO"
+                },
+                {
+                    "word": "MUCH"
+                },
+                {
+                    "word": "STUFF"
+                },
+                {
+                    "word": "WHICH"
+                },
+                {
+                    "word": "CAN"
+                },
+                {
+                    "word": "LEAD"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "PRETTY"
+                },
+                {
+                    "word": "CHAOTIC"
+                },
+                {
+                    "word": "KITCHEN"
+                },
+                {
+                    "word": "DRAWER"
+                },
+                {
+                    "word": "SITUATION"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "DESPITE"
+                },
+                {
+                    "word": "THAT"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "STILL"
+                },
+                {
+                    "word": "MAKE"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "POINT"
+                },
+                {
+                    "word": "OF"
+                },
+                {
+                    "word": "VISITING"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "LOCAL"
+                },
+                {
+                    "word": "MARKET"
+                },
+                {
+                    "word": "EVERY"
+                },
+                {
+                    "word": "COUPLE"
+                },
+                {
+                    "word": "OF"
+                },
+                {
+                    "word": "WEEKS"
+                },
+                {
+                    "word": "JUST"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "CATCH"
+                },
+                {
+                    "word": "UP"
+                },
+                {
+                    "word": "WITH"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "VENDORS"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "PICK"
+                },
+                {
+                    "word": "UP"
+                },
+                {
+                    "word": "FRESH"
+                },
+                {
+                    "word": "PRODUCE"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                },
+                {
+                    "word": "IT'S"
+                },
+                {
+                    "word": "A"
+                },
+                {
+                    "word": "NICE"
+                },
+                {
+                    "word": "BREAK"
+                },
+                {
+                    "word": "FROM"
+                },
+                {
+                    "word": "THE"
+                },
+                {
+                    "word": "USUAL"
+                },
+                {
+                    "word": "ROUTINE"
+                },
+                {
+                    "word": "AND"
+                },
+                {
+                    "word": "REMINDS"
+                },
+                {
+                    "word": "ME"
+                },
+                {
+                    "word": "WHY"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "USED"
+                },
+                {
+                    "word": "TO"
+                },
+                {
+                    "word": "ENJOY"
+                },
+                {
+                    "word": "SHOPPING"
+                },
+                {
+                    "word": "MORE"
+                },
+                {
+                    "word": "BACK"
+                },
+                {
+                    "word": "WHEN"
+                },
+                {
+                    "word": "I"
+                },
+                {
+                    "word": "HAD"
+                },
+                {
+                    "word": "MORE"
+                },
+                {
+                    "word": "TIME"
+                },
+                {
+                    "word": "ON"
+                },
+                {
+                    "word": "MY"
+                },
+                {
+                    "word": "HANDS"
+                },
+                {
+                    "tag": "speech-unit-statement"
+                }
+            ],
+            "Question": "{\"text\": \"How often do you go shopping?\", \"speaking-time\": 20, \"thinking-time\": 0}"
+        }
+    ]
+}

@@ -1,0 +1,66 @@
+# Ánh xạ tên logic → file thật. Tên file gốc trong annotation/ và sla/ bị xáo trộn khi tải về,
+# nên ánh xạ này được xác định bằng NỘI DUNG (khớp mã bài nộp với file điểm và audio), không theo tên.
+# Đường dẫn tương đối so với thư mục gốc project (D:\hoctap\Project1_KySu).
+root: ..
+train:
+  disfluent: annotation/eval-gec-ref (1).json          # 565 bài, 1400 câu P1, có hesitation/disfluency
+  gec: annotation/dev-notrans-quesonly (1).json         # 237 bài, 756 câu P1 (tập con của disfluent)
+  sla:
+    P1: sla/eval-sla-P4.tsv                             # 3068 bài, 100% có dữ liệu P1
+    P3: sla/train-sla-P4.tsv
+    P4: sla/dev-sla-P3.tsv
+    P5: sla/eval-sla-overall.tsv
+    overall: sla/eval-sla-P5.tsv                        # 1742 bài, giá trị bội 0.125 = trung bình 4 part
+  # STM (thời gian mức cụm). Nhãn <o,Q3,C,P1> = overall, audio quality, grade, part.
+  stm:
+    asr: stms/eval-asr.stm                              # disfluent, 565 bài / 3883 câu, có %hesitation%
+    fluent: stms/dev-fluent.stm                         # 237 bài / 1919 câu — dùng kiểm tra lớp fluent tự dựng (DoD S0)
+    gec: stms/dev-subset-gec.stm                        # 237 bài / 1919 câu
+# Chỉ dùng để KIỂM TRA RÒ RỈ (không được đọc nội dung làm ví dụ/thống kê — PIPELINE §1.2)
+heldout_score_files:
+  dev: [sla/dev-sla-P4.tsv, sla/README.txt, sla/dev-subset-sla-P1.tsv, sla/dev-subset-sla-P5.tsv]
+  eval: [sla/dev-subset-sla-overall.tsv, sla/dev-subset-sla-P4.tsv, sla/eval-sla-P3.tsv,
+         sla/train-sla-P3.tsv, sla/train-sla-overall.tsv]
+  dev_subset: [sla/dev-sla-P1.tsv, sla/dev-sla-overall.tsv, sla/dev-subset-sla-P3.tsv,
+               sla/train-sla-P1.tsv, sla/train-sla-P5.tsv]
+# Nhóm band theo điểm P1 (thang S&I ≈ CEFR)
+band_groups:
+  A2: [2.0, 2.5]
+  B1: [3.0, 3.5]
+  B2: [4.0, 4.5]
+  C1: [5.0, 5.5]
+# Topic của 20 câu hỏi P1 trong Train (gán tay, cố định). Dùng để loại ví dụ cùng chủ đề khi bốc few-shot.
+question_topics:
+  "How will speaking English help you in the future?": english
+  "What’s the best way for you to improve your English?": english
+  "How much do you enjoy travelling to different places?": travel
+  "What do you enjoy doing when you are on holiday?": travel
+  "How interested are you in learning about other countries?": other_countries
+  "How interested are you in music?": music
+  "Which famous person would you most like to meet?": famous_people
+  "How do you enjoy spending your free time?": free_time
+  "When you were a child, how did you spend your free time?": childhood
+  "If you could learn a new skill, what would it be?": skills
+  "Can you tell me about the place where you live?": hometown
+  "Where would you like to live in the future?": hometown
+  "What job would you like to have in the future?": future_plans
+  "What do you hope to do in the future?": future_plans
+  "Who in your family do you most enjoy spending time with?": family
+  "Who in your family are you most similar to?": family
+  "What do you and your friends enjoy doing together?": friends
+  "How interested are you in the environment?": environment
+  "How important is it to you to read or listen to the news?": news
+  "What’s your favourite time of year?": seasons
+# Lọc few-shot (S2)
+exemplar_filter:
+  max_part_overall_gap: 0.5      # |P1 − overall| ≤ 0.5 khi có điểm overall
+  require_overall: false         # 637/1400 câu không có overall (bài thiếu part) — không bắt buộc
+  length_iqr: true               # số từ GEC trong [q25, q75] của band
+  min_words: 5
+  exclude_tags: [unknown, code-switch, foreign-proper-noun]
+  min_audio_quality: 4           # PIPELINE S2: audio quality ≥ 4 (nhãn Q trong STM; QX/thiếu = loại). null = tắt
+  # Ghi đè theo band. A2 quá ít mẫu: không lọc độ dài/audio, chấp nhận ít ví dụ;
+  # phần còn thiếu bù bằng quy tắc band + phân phối S1 (prompt_lab gắn cờ low_confidence_band).
+  band_overrides:
+    A2: {length_iqr: false, min_audio_quality: null}
+  min_per_band: 50               # DoD S2; band không đạt sẽ được báo cáo

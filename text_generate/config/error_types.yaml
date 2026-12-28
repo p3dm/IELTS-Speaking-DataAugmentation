@@ -1,0 +1,58 @@
+# 4b — loại lỗi được phép chèn vào lớp fluent. Mã theo kiểu ERRANT do si_prep/edits.py sinh ra.
+# Xác suất bốc từng loại = edit_type_probs của band trong data/reports/band_text_stats.json (S1),
+# chuẩn hoá lại trên các loại CÓ trong danh sách `types` dưới đây.
+# [BẢO TRÌ] Muốn bỏ một loại: xoá dòng của nó. Muốn đổi cách mô tả cho LLM: sửa chuỗi mô tả.
+
+# Bỏ: R:ORTH (transcript IN HOA nên không thấy), R:SPELL (lời nói không có lỗi chính tả).
+types:
+  R:OTHER: "wrong word choice: replace a word or short phrase with one a learner would wrongly use (e.g. 'do a mistake' instead of 'make a mistake', 'hear music' instead of 'listen to music')"
+  U:OTHER: "an unnecessary extra word that should not be there (e.g. 'discuss about', 'return back', 'more better')"
+  M:OTHER: "leave out a needed word (not an article, preposition or pronoun; e.g. 'I want go' instead of 'I want to go')"
+  R:VERB:FORM: "wrong verb form (e.g. 'enjoy to go' instead of 'enjoy going', 'can goes', missing 'to')"
+  R:VERB:TENSE: "wrong tense (e.g. present instead of past)"
+  R:VERB:SVA: "subject-verb agreement error (e.g. 'he like', 'they is')"
+  R:NOUN:NUM: "singular/plural noun error (e.g. 'many friend', 'a books')"
+  R:MORPH: "wrong word form of the right word (e.g. 'beauty' instead of 'beautiful', 'relax' instead of 'relaxing')"
+  M:DET: "leave out an article or determiner (a/an/the/this...)"
+  U:DET: "add an unnecessary article or determiner"
+  R:DET: "use the wrong article or determiner"
+  M:PREP: "leave out a needed preposition"
+  U:PREP: "add an unnecessary preposition (e.g. 'go to shopping')"
+  R:PREP: "use the wrong preposition"
+  M:PRON: "leave out a needed pronoun"
+  U:PRON: "add an unnecessary pronoun"
+  R:PRON: "use the wrong pronoun"
+  M:VERB: "leave out a needed verb or auxiliary (e.g. 'I very happy')"
+  U:VERB: "add an unnecessary verb or auxiliary (e.g. 'I am agree')"
+  M:CONJ: "leave out a needed conjunction"
+  U:CONJ: "add an unnecessary conjunction"
+  R:CONJ: "use the wrong conjunction"
+
+# Số lỗi: bốc từ n_edits_pmf của band (S1), nhân với (số từ GEC của mẫu / trung vị số từ GEC của band),
+# làm tròn ngẫu nhiên; tối đa 1 lỗi mỗi `max_words_per_edit` từ.
+max_words_per_edit: 4
+
+# Nghiệm thu một lần sinh (đo lại bằng edits.extract(fluent, GEC)):
+#   |số edit đo được − số lỗi yêu cầu| ≤ max_count_diff  và  tỉ lệ loại lỗi khớp ≥ min_type_recall.
+# Bộ phân loại tự viết kém ERRANT (gộp edit liền nhau, nhiều R:OTHER) nên ngưỡng loại để thấp.
+accept:
+  max_count_diff: 1
+  min_type_recall: 0.5
+
+# Mỗi edit LLM đề xuất được kiểm RIÊNG: áp lên câu hiện tại, đo lại bằng edits.extract, phải ra đúng 1 edit.
+# Loại "hiệu lực" của edit = loại đo được. Nếu loại đo được khác loại LLM khai nhưng hai loại nằm chung
+# một nhóm dưới đây (bộ phân loại không có POS nên không tách được) thì edit vẫn lấp ô của loại LLM khai.
+# Ví dụ "my neck hurts" → "my neck hurt": edits.py chỉ thấy đuôi -s nên gán R:NOUN:NUM, ý định là R:VERB:SVA.
+equivalent:
+  - [R:VERB:SVA, R:NOUN:NUM]
+
+# Loại lỗi còn thiếu sau khi hết lượt LLM → chèn bằng luật code (fluent_4b.py: RULES), vẫn qua cùng bước đo.
+# Chỉ dùng cho loại từ đóng; R:OTHER / U:OTHER / M:OTHER / R:MORPH luôn do LLM. Tắt: --no-rule-fallback.
+rule_fallback: true
+
+# Ô vẫn trống sau luật (thường là loại mở R:OTHER/U:OTHER/M:OTHER/R:MORPH) → đổi sang một loại từ đóng khác,
+# bốc theo edit_type_probs của band, chèn bằng luật. Giữ đúng SỐ lỗi (lỗi/100 từ), chỉ lệch loại.
+# Mỗi edit đổi được ghi substituted_for = loại gốc. Đổi quá max_substituted_frac số lỗi yêu cầu → mẫu không đạt
+# (để phân bố loại lỗi của band không bị lệch quá). Tắt: substitute_missing: false.
+substitute_missing: true
+max_substituted_frac: 0.5

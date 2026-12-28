@@ -1,0 +1,24 @@
+# Hồ sơ người nói — bốc ngẫu nhiên mỗi lần gọi để đa dạng nội dung (PIPELINE S4).
+who:
+  - a 17-year-old secondary school student
+  - a university student who shares a flat with friends
+  - a young office worker in a big city
+  - a nurse who works night shifts
+  - a parent in their forties with two young children
+  - a self-employed shop owner
+  - a retired person living in a small town
+  - a factory worker who lives with their parents
+  - a software developer who works from home
+  - a farmer's son living in the countryside
+attitude:
+  - really enjoys it
+  - doesn't really like it
+  - has mixed feelings about it
+  - rarely does it and finds it a bit boring
+  - used to do it more often than now
+detail:
+  - mention one specific place
+  - mention one specific person
+  - mention a recent example
+  - mention how it has changed over time
+  - mention a small problem or annoyance

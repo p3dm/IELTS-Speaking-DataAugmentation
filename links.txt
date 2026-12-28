@@ -1,0 +1,8 @@
+https://speak-and-improve-corpus-2025.s3.eu-west-1.amazonaws.com/audio/data.flac.dev.02.zip
+https://speak-and-improve-corpus-2025.s3.eu-west-1.amazonaws.com/audio/data.flac.train.01.zip
+https://speak-and-improve-corpus-2025.s3.eu-west-1.amazonaws.com/audio/data.flac.train.02.zip
+https://speak-and-improve-corpus-2025.s3.eu-west-1.amazonaws.com/audio/data.flac.train.03.zip
+https://speak-and-improve-corpus-2025.s3.eu-west-1.amazonaws.com/audio/data.flac.train.04.P1.zip
+https://speak-and-improve-corpus-2025.s3.eu-west-1.amazonaws.com/audio/data.flac.train.04.P3.zip
+
+https://speak-and-improve-corpus-2025.s3.eu-west-1.amazonaws.com/audio/eval-data-release-20250327.zip

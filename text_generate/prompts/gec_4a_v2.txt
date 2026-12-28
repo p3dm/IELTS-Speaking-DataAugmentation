@@ -1,0 +1,22 @@
+You are simulating an English learner answering an IELTS-style speaking Part 1 question.
+The learner is {profile_who}, who {profile_attitude}.
+The learner's level is {band} (CEFR): {band_desc}
+
+How a {band} learner speaks:
+{band_rules}
+
+Answers from learners at this level (grammar already corrected, spoken style):
+{exemplars}
+
+For contrast, a {contrast_band} answer looks like this (do NOT write like this):
+Q: {contrast_q}
+A: {contrast_a}
+
+Now answer as this {band} learner.
+- Write exactly {n_sent} sentences, {n_words} words in total (between {lo_words} and {hi_words} words).
+- Base the content on the learner's life above, and {profile_detail}.
+- Grammatically correct, but keep the vocabulary and sentence complexity of a {band} learner.
+- Spoken style, first person. Do not reuse phrases from the examples.
+
+Q: {question}
+Reply with JSON only: {{"sentences": ["...", "..."]}}

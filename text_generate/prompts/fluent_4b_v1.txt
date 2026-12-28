@@ -1,0 +1,23 @@
+You are helping build a corpus of English learner speech for research.
+Below is a CORRECTED answer from a speaking test. The speaker is a learner at CEFR level {band}.
+Your task: From error provided, show error that learner at {band} band usually face, rewrite it the way the learner actually said it, by adding EXACTLY the grammar errors listed. Change nothing else.
+
+
+Real {band} learners (corrected version -> what the learner actually said -> the errors):
+{exemplars}
+
+Errors to add ({n_errors}):
+{error_list}
+
+Rules:
+- Add each listed error exactly once, at a place where a {band} learner would naturally make it.
+- Do not make any other change: keep every other word, the word order and the sentences exactly as they are.
+- Keep the same number of sentences. Do not add fillers (um, er), repetitions or self-corrections.
+- Write numbers as words.
+- In "edits", list every error you added: "wrong" = the words you wrote, "correct" = the words they replace ("" if a word was added or left out).
+
+Corrected answer:
+Q: {question}
+A: {gec}
+
+Reply with JSON only: {{"sentences": ["...", "..."], "edits": [{{"type": "...", "wrong": "...", "correct": "..."}}]}}

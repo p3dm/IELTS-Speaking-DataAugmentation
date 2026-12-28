@@ -1,0 +1,53 @@
+# Nhóm band theo thang S&I (≈ CEFR). target_band = điểm S&I.
+# words / ideas / sent_len là PLACEHOLDER — sẽ thay bằng phân phối từ S1 (S&I Train P1).
+# desc: diễn giải ngắn, tự viết (không chép descriptor chính thức). rules: ràng buộc cụ thể cho model nhỏ (prompt v2+).
+order: [A2, B1, B2, C1]
+bands:
+  A2:
+    si_score: [2.0, 2.5]
+    words: [20, 40]
+    ideas: [1, 2]
+    sent_len: 7
+    desc: >-
+      Very short answers about familiar everyday things. Mostly simple sentences joined
+      with "and", "but", "because". Basic, repeated vocabulary. Ideas are listed, not developed.
+    rules: |-
+      - Short simple sentences, usually 5-9 words each.
+      - Only very common everyday words (like, go, buy, good, big, nice, very). No idioms, no phrasal verbs.
+      - Join ideas only with "and", "but", "because", "so". It is fine to repeat words.
+  B1:
+    si_score: [3.0, 3.5]
+    words: [35, 60]
+    ideas: [2, 2]
+    sent_len: 11
+    desc: >-
+      Answers the question directly and gives one simple reason or example. Some complex
+      sentences (because/when/if) but mostly simple. Everyday vocabulary, some repetition.
+    rules: |-
+      - Mostly simple sentences, with one or two using "because", "when" or "if".
+      - Everyday vocabulary; some words are repeated. No idioms, no rare words.
+      - Give a direct answer, then one simple reason or example.
+  B2:
+    si_score: [4.0, 4.5]
+    words: [50, 80]
+    ideas: [2, 3]
+    sent_len: 14
+    desc: >-
+      Develops the answer with reasons and examples. Mix of simple and complex sentences,
+      some less common vocabulary and collocations. Clear links between ideas.
+    rules: |-
+      - Mix of simple and complex sentences (relative clauses, "although", "since", "which").
+      - Use two or three less common words or collocations (e.g. "tend to", "on a budget", "convenient").
+      - Develop each idea with a reason or a concrete example.
+  C1:
+    si_score: [5.0, 5.5]
+    words: [60, 95]
+    ideas: [2, 3]
+    sent_len: 17
+    desc: >-
+      Fluent, natural answers with nuance and personal perspective. Wide range of structures
+      and idiomatic, precise vocabulary. Ideas flow smoothly with varied linking.
+    rules: |-
+      - Varied structures: hedging ("I'd say", "it depends"), contrast, conditionals, a cleft or fronted phrase.
+      - Precise and idiomatic vocabulary, but conversational, not written or formal.
+      - Show nuance: a personal opinion with a qualification or an exception.

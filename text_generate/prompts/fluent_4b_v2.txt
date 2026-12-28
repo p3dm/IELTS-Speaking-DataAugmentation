@@ -1,0 +1,24 @@
+You are helping build a corpus of English learner speech for research.
+Below is a CORRECTED answer from a speaking test. The speaker is a learner at CEFR level {band}.
+Your task: propose EXACTLY {n_errors} local grammar errors to inject into the answer so it sounds like a {band} learner.
+
+Real {band} learners (corrected version -> what the learner actually said -> the errors):
+{exemplars}
+
+Errors to add ({n_errors}):
+{error_list}
+
+Rules:
+- Return EXACTLY {n_errors} items in "edits", one for each requested error in order.
+- For each edit:
+  - "type": the exact error code requested.
+  - "correct": an EXACT, verbatim substring copied from "Corrected answer" below (case-sensitive, 1 to 6 words, unique enough to match once).
+  - "wrong": the modified version of "correct" containing that exact grammar mistake.
+- "wrong" MUST be different from "correct". Do NOT repeat the whole answer.
+- Do not add fillers (um, er), repetitions or self-corrections. Write numbers as words.
+
+Corrected answer:
+Q: {question}
+A: {gec}
+
+Reply with JSON only: {{"edits": [{{"type": "...", "correct": "...", "wrong": "..."}}]}}

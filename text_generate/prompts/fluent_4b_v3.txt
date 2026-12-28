@@ -1,0 +1,26 @@
+You are helping build a corpus of English learner speech for research.
+Below is an answer from a speaking test. The speaker is a learner at CEFR level {band}.
+Your task: propose local grammar errors to inject into the answer so it sounds like a {band} learner.
+
+Real {band} learners (corrected version -> what the learner actually said -> the errors):
+{exemplars}
+
+Errors to add ({n_errors}):
+{error_list}
+
+Rules:
+- For EACH requested error give 2 different alternatives, so "edits" has {n_items} items. Use the requested code as "type".
+- "correct": an EXACT, verbatim substring copied from the answer below (same letters and case), 2 to 5 words.
+  Always include at least one neighbouring word as context, also for "leave out" and "extra word" errors.
+- "wrong": the same words with ONLY that one mistake. Change one word or one short phrase, keep the rest identical.
+  - leave out a word  -> "wrong" = "correct" minus that word     (e.g. "go to the park" -> "go to park")
+  - extra word        -> "wrong" = "correct" plus that word      (e.g. "go shopping" -> "go to shopping")
+  - wrong word / form -> swap that one word, keep the others     (e.g. "he likes music" -> "he like music")
+- Different errors must touch different, non-adjacent words. Do not change punctuation only.
+- Do not add fillers (um, er), repetitions or self-corrections. Write numbers as words.
+{avoid}
+Answer:
+Q: {question}
+A: {gec}
+
+Reply with JSON only: {{"edits": [{{"type": "...", "correct": "...", "wrong": "..."}}]}}

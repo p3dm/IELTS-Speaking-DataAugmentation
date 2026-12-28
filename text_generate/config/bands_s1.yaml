@@ -1,0 +1,89 @@
+# SINH TỰ ĐỘNG bởi si_prep/text_stats.py từ S&I Train P1 — không sửa tay; sửa bands_v3.yaml hoặc script.
+# words = [q25, q75] số từ lớp GEC; sent_len = trung vị từ/câu GEC; 'a-b words' trong rules = [q25, q75] từ/câu.
+# score_pmf = số câu Train theo từng điểm P1 trong nhóm band (trọng số bốc nhãn .tsv).
+order:
+- A2
+- B1
+- B2
+- C1
+bands:
+  A2:
+    si_score:
+    - 2.0
+    - 2.5
+    words:
+    - 12
+    - 20
+    ideas:
+    - 1
+    - 2
+    sent_len: 11
+    desc: Very short answers about familiar everyday things. Mostly simple sentences joined with "and", "but", "because".
+      Basic, repeated vocabulary. Ideas are listed, not developed.
+    rules: |-
+      - Short simple sentences, usually 10-13 words each.
+      - Only very common everyday words. No idioms, no phrasal verbs, no adverbs like "usually" more than once.
+      - Join ideas only with "and", "but", "because", "so". Repeating words is normal.
+    score_pmf:
+      2.0: 10
+      2.5: 29
+  B1:
+    si_score:
+    - 3.0
+    - 3.5
+    words:
+    - 19
+    - 32
+    ideas:
+    - 2
+    - 2
+    sent_len: 14
+    desc: Answers the question directly and gives one simple reason or example. Some complex sentences (because/when/if)
+      but mostly simple. Everyday vocabulary, some repetition.
+    rules: |-
+      - Most sentences 10-20 words. One or two sentences use "because", "when" or "if".
+      - Everyday vocabulary only; some words are repeated. No idioms, no uncommon words.
+      - Give a direct answer, then one simple reason or example.
+    score_pmf:
+      3.0: 134
+      3.5: 259
+  B2:
+    si_score:
+    - 4.0
+    - 4.5
+    words:
+    - 25
+    - 38
+    ideas:
+    - 2
+    - 3
+    sent_len: 14
+    desc: Develops the answer with reasons and examples. Mix of simple and complex sentences, some less common vocabulary
+      and collocations. Clear links between ideas.
+    rules: |-
+      - Most sentences 11-20 words. Mix simple sentences with some complex ones (relative clauses, contrast, reason).
+      - A few less common words or natural collocations, used correctly. Not academic, not idiomatic.
+      - Develop each idea with a reason or a concrete example from the speaker's life.
+    score_pmf:
+      4.0: 351
+      4.5: 379
+  C1:
+    si_score:
+    - 5.0
+    - 5.5
+    words:
+    - 30
+    - 43
+    ideas:
+    - 2
+    - 3
+    sent_len: 15
+    desc: Fluent, natural answers with nuance and personal perspective. Wide range of structures and idiomatic,
+      precise vocabulary. Ideas flow smoothly with varied linking.
+    rules: |-
+      - Varied structures: hedging, contrast, conditionals, fronted phrases. Sentence length varies a lot.
+      - Precise, idiomatic and rare-used vocabulary, but it must sound SPOKEN, casual and relate with context, not written or formal.
+      - Show nuance: a personal opinion with a qualification or an exception.
+    score_pmf:
+      5.0: 191
+      5.5: 47
