@@ -48,9 +48,41 @@ class FillSlotsTests(unittest.TestCase):
         self.assertEqual(len(meas), 2)
         self.assertFalse(any("  " in s for s in d.sents))
 
+    def test_rewrite_diff_keeps_matching_edits_and_reverts_others(self):
+        # bản LLM viết lại có 3 chỗ khác; chỉ 2 ô → chỗ thứ ba (đổi "relaxing" → "relax") không được áp
+        version = "I like read books and watching movies at home. He like music because it is relax."
+        cands = F.diff_candidates(F.Draft(GEC).sents, version)
+        self.assertEqual(len(cands), 3)
+        d, rej = run(["R:VERB:FORM", "R:VERB:SVA"], cands)
+        self.assertEqual(sorted(x["type"] for x in d.accepted), ["R:VERB:FORM", "R:VERB:SVA"])
+        self.assertIn("relaxing", d.sents[1])                  # đã hoàn nguyên
+        self.assertTrue(d.sents[0].endswith("at home."))       # giữ dấu câu gốc
+
+    def test_rewrite_diff_insert_and_delete(self):
+        cands = F.diff_candidates(GEC, "I like reading the books and watching movies at home. He likes music it is relaxing.")
+        d, _ = run(["U:DET", "M:CONJ"], cands)
+        self.assertEqual(sorted(x["type"] for x in d.accepted), ["M:CONJ", "U:DET"])
+        self.assertFalse(any("  " in s for s in d.sents))
+
+    def test_unnatural_edits_rejected(self):
+        d, rej = run(["U:OTHER", "U:PRON"],
+                     [{"type": "U:OTHER", "correct": "at home", "wrong": "at home home"},
+                      {"type": "U:PRON", "correct": "is relaxing", "wrong": "is relaxing it"}])
+        self.assertEqual(d.accepted, [])
+        self.assertEqual(len(rej), 2)
+
+    def test_irregular_past_table(self):
+        self.assertEqual(F.IRREG["got"], "get")
+        self.assertEqual(F.PAST2BASE["found"], "find")
+
+    def test_swap_keeps_capital(self):
+        d = F.Draft(["On weekends I relax."])
+        c = F.rule_candidates(d, "R:PREP", random.Random(0))
+        self.assertEqual(c[0]["wrong"], "In weekends")
+
     def test_rules_produce_requested_type(self):
         for t in ("M:DET", "R:DET", "U:DET", "R:PREP", "R:VERB:SVA", "M:VERB", "M:CONJ", "R:NOUN:NUM"):
-            d = F.Draft(GEC + ["Last week we went to the park."])
+            d = F.Draft(GEC + ["Last week we went to the park with my friends."])
             slots = C.Counter([t])
             F.fill_slots(d, slots, F.rule_candidates(d, t, random.Random(0)), EQUIV, "rule", [])
             self.assertEqual(sum(slots.values()), 0, t)

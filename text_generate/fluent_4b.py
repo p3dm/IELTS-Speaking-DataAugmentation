@@ -4,10 +4,14 @@ Mỗi mẫu:
   1. Code bốc trước số lỗi (n_edits_pmf của band, co giãn theo độ dài) và loại lỗi (edit_type_probs của band) từ S1.
      Danh sách này là các "ô" cần lấp.
   2. Prompt gồm: few-shot cặp GEC → fluent + danh sách lỗi từ ngân hàng ví dụ S&I Train (cùng band, khác topic),
-     danh sách lỗi cần chèn (mỗi lỗi xin 2 phương án), câu hiện tại của mẫu.
+     danh sách lỗi cần chèn, câu hiện tại của mẫu.
+     --mode rewrite (mặc định, prompt v4): LLM viết lại CẢ câu trả lời (2 bản) có chèn lỗi; code diff từng từ với
+       câu hiện tại (diff_candidates) → mỗi chỗ khác là một edit ứng viên, chép nguyên văn từ câu gốc.
+     --mode edits (prompt v3): LLM trả cặp correct/wrong; hay hỏng vì LLM không chép đúng nguyên văn.
   3. KIỂM TỪNG EDIT RIÊNG (Draft.try_edit): áp lên câu hiện tại, đo lại bằng si_prep/edits.extract → phải ra đúng
-     1 edit, không chạm/kề lỗi đã chèn. Loại đo được (không phải loại LLM khai) quyết định edit lấp ô nào;
-     edit có loại không còn ô thì bỏ → không bao giờ có edit ngoài danh sách.
+     1 edit, không chạm/kề lỗi đã chèn, qua bộ lọc tự nhiên (unnatural: không tạo lặp từ, không gắn từ cuối câu),
+     dài ≤ max_edit_words. Loại đo được (không phải loại LLM khai) quyết định edit lấp ô nào; edit có loại không
+     còn ô thì không áp (= hoàn nguyên) → không bao giờ có edit ngoài danh sách.
   4. Còn ô trống → gọi lại model CHỈ cho các ô đó, trên câu đã chèn một phần (seed + k).
      Hết lượt mà vẫn thiếu ô loại từ đóng (DET/PREP/PRON/VERB/CONJ/NOUN:NUM) → chèn bằng luật code (RULES).
   5. Đo lại cả câu fluent so với GEC → edit_match (ngưỡng trong config/error_types.yaml).
@@ -29,6 +33,7 @@ import random
 import re
 import statistics as st
 import sys
+from difflib import SequenceMatcher
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -41,7 +46,11 @@ SCHEMA_4B = {"type": "object", "required": ["edits"], "properties": {
     "edits": {"type": "array", "items": {"type": "object", "required": ["type", "wrong", "correct"], "properties": {
         "type": {"type": "string"}, "wrong": {"type": "string"}, "correct": {"type": "string"}}}}}}
 
+SCHEMA_REWRITE = {"type": "object", "required": ["versions"], "properties": {
+    "versions": {"type": "array", "items": {"type": "string"}}}}
+
 TYPE_RE = re.compile(r"[MRU]:[A-Z]+(?::[A-Z]+)?")
+WORD_RE = re.compile(r"[A-Za-z0-9]+(?:['-][A-Za-z0-9]+)*")      # cùng cách tách từ với si_format.si_units
 
 
 def norm_quotes(s):
@@ -78,6 +87,18 @@ def _snap(s, a, b):
     while b < len(s) and re.match(r"[\w']", s[b]):
         b += 1
     return a, b
+
+
+def unnatural(old, new):
+    """[BẢO TRÌ] Bộ lọc tự nhiên cho một edit (old → new là cùng một câu trước/sau khi chèn). Trả về lý do bỏ."""
+    ow = [w.lower() for w in WORD_RE.findall(old)]
+    nw = [w.lower() for w in WORD_RE.findall(new)]
+    dup = lambda ws: sum(x == y for x, y in zip(ws, ws[1:]))                   # noqa: E731
+    if dup(nw) > dup(ow):
+        return "tạo lặp từ liền nhau (là disfluency, không phải lỗi)"
+    if len(nw) > len(ow) and nw[:len(ow)] == ow:
+        return "chỉ gắn thêm từ vào cuối câu"
+    return None
 
 
 class Draft:
@@ -128,6 +149,9 @@ class Draft:
                     meas = extract(words_of(new), words_of(self.sents))
                     if len(meas) != 1:
                         return None, None, None, f"đo được {len(meas)} edit (cần đúng 1)"
+                    why = unnatural(s, new[i])
+                    if why:
+                        return None, None, None, why
                     pp, qq = (0, 0) if ms != m.start() else (p, q)
                     return new, (i, ms, me, pp, qq, len(w) - shrink), meas[0], None
         return None, None, None, ("chạm/kề lỗi đã chèn" if found_any else "không tìm thấy 'correct' trong câu")
@@ -140,7 +164,7 @@ class Draft:
         self.spans.append((i, *_snap(new[i], a + p, a + lw - q)))
 
 
-def fill_slots(draft, slots, candidates, equiv, origin, rejected):
+def fill_slots(draft, slots, candidates, equiv, origin, rejected, max_edit_words=4):
     """Thử lần lượt các edit ứng viên; edit đạt thì lấp một ô theo loại đo được."""
     for ed in candidates:
         if sum(slots.values()) == 0:
@@ -148,12 +172,17 @@ def fill_slots(draft, slots, candidates, equiv, origin, rejected):
         declared = norm_type(ed.get("type"))
         correct, wrong = ed.get("correct") or "", ed.get("wrong") or ""
         new, loc, meas, why = draft.try_edit(correct, wrong)
+        if why is None and max(len(meas["o"].split()), len(meas["c"].split())) > max_edit_words:
+            why = f"edit dài quá {max_edit_words} từ (viết lại, không phải lỗi cục bộ)"
         if why is None:
             t = meas["type"]
             if slots[t] > 0:
                 eff = t
             elif slots[declared] > 0 and frozenset((t, declared)) in equiv:
                 eff = declared
+            elif not declared and any(slots[s] > 0 and frozenset((t, s)) in equiv for s in list(slots)):
+                # rewrite: LLM không khai loại → lấy ô còn trống cùng nhóm tương đương
+                eff = next(s for s in list(slots) if slots[s] > 0 and frozenset((t, s)) in equiv)
             else:
                 eff, why = None, f"đo được {t}, không còn ô loại này"
         if why:
@@ -190,7 +219,14 @@ def _drop_s(w):
 
 PAST2BASE = {f: b for f, b in IRREG.items() if f != b and b not in ("be", "have", "do")}
 PAST2BASE.update({"was": "is", "were": "are", "did": "do", "had": "have"})
-SWAP = lambda table: (lambda m: m.group(1) + table[m.group(2).lower()] + m.group(3))   # noqa: E731
+def SWAP(table):
+    """Đổi từ ở nhóm 2 theo bảng, giữ chữ hoa đầu từ ("On weekends" → "In weekends", không phải "in")."""
+    def f(m):
+        old, new = m.group(2), table[m.group(2).lower()]
+        if old[:1].isupper() and new != "I":
+            new = new[:1].upper() + new[1:]
+        return m.group(1) + new + m.group(3)
+    return f
 BE_FOR = {"i": "am", "you": "are", "we": "are", "they": "are"}
 
 RULES = {
@@ -228,6 +264,36 @@ RULES = {
     "R:VERB:FORM": [(r"\b(want|wants|wanted|need|needs|try|tried|like|love|plan|hope|decided|going|have|has) to "
                      r"(?!(?:the|a|an|my|be)\b)([a-z]{2,})\b", lambda m: f"{m.group(1)} to {_ing(m.group(2))}")],
 }
+
+
+def diff_candidates(sents, answer):
+    """Chế độ rewrite: diff từng từ giữa câu hiện tại và bản LLM viết lại → mỗi chỗ khác = một edit ứng viên
+    {"correct", "wrong"}, lấy nguyên văn từ câu hiện tại (kèm 1 từ ngữ cảnh mỗi bên, cùng câu) nên luôn tìm thấy.
+    Dấu câu/chữ hoa của câu gốc được giữ; chỉ từ thay đổi lấy từ bản LLM. Chỗ khác trải qua 2 câu thì bỏ."""
+    toks = [(i, m.start(), m.end()) for i, s in enumerate(sents) for m in WORD_RE.finditer(s)]
+    a = [sents[i][x:y].lower() for i, x, y in toks]
+    new = WORD_RE.findall(norm_quotes(answer))
+    out = []
+    for tag, i1, i2, j1, j2 in SequenceMatcher(None, a, [w.lower() for w in new], autojunk=False).get_opcodes():
+        if tag == "equal":
+            continue
+        ins = " ".join(new[j1:j2])
+        if i2 > i1:                                            # thay / xoá từ i1..i2-1
+            if len({toks[k][0] for k in range(i1, i2)}) > 1:
+                continue
+            s, cs, ce, rep = toks[i1][0], toks[i1][1], toks[i2 - 1][2], ins
+            lk, rk = i1 - 1, i2
+        elif i1 < len(toks) and (i1 == 0 or toks[i1][0] == toks[i1 - 1][0]):   # chèn trước từ i1
+            s, cs = toks[i1][0], toks[i1][1]
+            ce, rep, lk, rk = cs, ins + " ", i1 - 1, i1
+        else:                                                  # chèn sau từ cuối câu (i1-1)
+            s, cs = toks[i1 - 1][0], toks[i1 - 1][2]
+            ce, rep, lk, rk = cs, " " + ins, i1 - 1, i1
+        text = sents[s]
+        L = toks[lk][1] if lk >= 0 and toks[lk][0] == s else cs
+        R = toks[rk][2] if rk < len(toks) and toks[rk][0] == s else ce
+        out.append({"type": "", "correct": text[L:R], "wrong": text[L:cs] + rep + text[ce:R]})
+    return out
 
 
 def weighted_order(probs, rng):
@@ -379,7 +445,9 @@ def report(recs, stats, order, header):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", required=True, help="runs/<run>.jsonl do prompt_lab.py (4a) ghi")
-    ap.add_argument("--prompt", default="prompts/fluent_4b_v3.txt")
+    ap.add_argument("--mode", choices=("rewrite", "edits"), default="rewrite",
+                    help="rewrite: LLM viết lại cả câu, code diff (mặc định) · edits: LLM trả cặp correct/wrong (v3)")
+    ap.add_argument("--prompt", default=None, help="mặc định: fluent_4b_v4.txt (rewrite) / fluent_4b_v3.txt (edits)")
     ap.add_argument("--exemplars", default="exemplars_si/exemplars_si_train_v1.jsonl")
     ap.add_argument("--error-types", default="config/error_types.yaml")
     ap.add_argument("--stats", default="data/reports/band_text_stats.json")
@@ -390,6 +458,7 @@ def main():
     ap.add_argument("--no-rule-fallback", action="store_true", help="không chèn lỗi bằng luật code khi LLM thiếu")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
+    a.prompt = a.prompt or ("prompts/fluent_4b_v4.txt" if a.mode == "rewrite" else "prompts/fluent_4b_v3.txt")
 
     llm = load_yaml(ROOT / "config/llm.yaml")
     llm = {**llm, "options": {**llm.get("options", {}), "temperature": a.temperature}}
@@ -398,6 +467,7 @@ def main():
     use_rules = etypes.get("rule_fallback", True) and not a.no_rule_fallback
     use_subs = etypes.get("substitute_missing", True)
     max_sub_frac = etypes.get("max_substituted_frac", 0.5)
+    max_ew = etypes.get("max_edit_words", 4)
     equiv = {frozenset(p) for g in etypes.get("equivalent", []) for p in
              ((x, y) for x in g for y in g if x != y)}
     exemplars = load_jsonl(ROOT / a.exemplars)
@@ -407,7 +477,7 @@ def main():
     model = a.model or recs[0].get("model") or llm["model"]
     cfg_hash = file_hash(ROOT / "config/llm.yaml", ROOT / a.prompt, ROOT / a.exemplars, ROOT / a.error_types,
                          ROOT / a.stats, ROOT / "fluent_4b.py",
-                         extra=f"model={model}|retries={a.max_retries}|temp={a.temperature}|rules={use_rules}"
+                         extra=f"mode={a.mode}|model={model}|retries={a.max_retries}|temp={a.temperature}|rules={use_rules}"
                                f"|subs={use_subs}:{max_sub_frac}")
     order = [b for b in ("A2", "B1", "B2", "C1") if b in stats]
 
@@ -418,7 +488,8 @@ def main():
         gec_words = words_of(r["sentences"])
         requested = plan_errors(stats[r["band"]], etypes, len(gec_words), rng)
         r["requested_edits"] = requested
-        info = {"seed": call_seed(r["seed"], "4b"), "attempts": 0, "prompt_file": a.prompt, "config_hash": cfg_hash,
+        info = {"seed": call_seed(r["seed"], "4b"), "attempts": 0, "mode": a.mode, "prompt_file": a.prompt,
+                "config_hash": cfg_hash,
                 "model": model, "exemplar_ids": [], "prompts": []}
         if not requested:
             r.update(fluent_sentences=list(r["sentences"]), llm_edits=[], injected_edits=[], rejected_edits=[],
@@ -439,19 +510,29 @@ def main():
             prompt = build_prompt(template, r, shots, slots, etypes, draft)
             info["prompts"].append(prompt)
             info["attempts"] = k + 1
+            key, schema = ("versions", SCHEMA_REWRITE) if a.mode == "rewrite" else ("edits", SCHEMA_4B)
             try:
-                raw, _, _ = ollama_chat(llm, model, prompt, info["seed"] + k, schema=SCHEMA_4B)
+                raw, _, _ = ollama_chat(llm, model, prompt, info["seed"] + k, schema=schema)
                 out = json.loads(raw)
-                cands = [e for e in out.get("edits", []) if isinstance(e, dict)] \
-                    if isinstance(out.get("edits"), list) else []
+                got = out.get(key) if isinstance(out.get(key), list) else []
             except json.JSONDecodeError:
-                cands = []
+                got = []
             except OSError as e:
                 sys.exit(f"Không gọi được Ollama ở {llm['host']} ({e}).")
-            llm_edits.append(cands)
-            # ứng viên đúng loại LLM khai được thử trước, rồi mới tới phần còn lại
-            cands.sort(key=lambda e: slots[norm_type(e.get("type"))] == 0)
-            fill_slots(draft, slots, cands, equiv, f"llm{k}", rejected)
+            if a.mode == "rewrite":
+                # mỗi bản viết lại → diff với câu HIỆN TẠI → edit ứng viên; edit không lấp ô nào thì không áp
+                # (= hoàn nguyên). Bản 2 diff sau khi bản 1 đã chèn: chỗ bản 2 "bỏ" lỗi của bản 1 chạm vùng đã
+                # chèn nên tự bị loại.
+                versions = [v for v in got if isinstance(v, str) and v.strip()]
+                llm_edits.append(versions)
+                for v in versions:
+                    fill_slots(draft, slots, diff_candidates(draft.sents, v), equiv, f"llm{k}", rejected, max_ew)
+            else:
+                cands = [e for e in got if isinstance(e, dict)]
+                llm_edits.append(cands)
+                # ứng viên đúng loại LLM khai được thử trước, rồi mới tới phần còn lại
+                cands.sort(key=lambda e: slots[norm_type(e.get("type"))] == 0)
+                fill_slots(draft, slots, cands, equiv, f"llm{k}", rejected, max_ew)
         if use_rules:
             for t in list(slots.elements()):
                 if slots[t] > 0:

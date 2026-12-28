@@ -55,4 +55,8 @@ rule_fallback: true
 # Mỗi edit đổi được ghi substituted_for = loại gốc. Đổi quá max_substituted_frac số lỗi yêu cầu → mẫu không đạt
 # (để phân bố loại lỗi của band không bị lệch quá). Tắt: substitute_missing: false.
 substitute_missing: true
+
+# Một edit (đo bằng edits.extract) dài quá số từ này ở bên fluent hoặc GEC → bỏ: đó là LLM viết lại/đổi ý,
+# không phải lỗi cục bộ của người học. Quan trọng ở --mode rewrite, nơi LLM có thể diễn đạt lại cả cụm.
+max_edit_words: 4
 max_substituted_frac: 0.5

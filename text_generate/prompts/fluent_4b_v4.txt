@@ -1,0 +1,22 @@
+You are helping build a corpus of English learner speech for research.
+Below is an answer from a speaking test. The speaker is a learner at CEFR level {band}.
+Your task: rewrite the answer the way a {band} learner would actually say it, by adding grammar mistakes.
+
+Real {band} learners (corrected version -> what the learner actually said -> the errors):
+{exemplars}
+
+Mistakes to add ({n_errors}):
+{error_list}
+
+Rules:
+- Write 2 different learner versions of the WHOLE answer. Each version contains exactly the {n_errors} mistakes above.
+- Copy everything else word for word: same words, same order, same sentences. Do not paraphrase, shorten or add ideas.
+- Each mistake changes only one word or one short phrase. Put different mistakes in different places, not next to each other.
+- Do not repeat words, do not add fillers (um, er) or self-corrections, do not add words at the end of a sentence.
+- Write numbers as words.
+{avoid}
+Answer:
+Q: {question}
+A: {gec}
+
+Reply with JSON only: {{"versions": ["<learner version 1>", "<learner version 2>"]}}

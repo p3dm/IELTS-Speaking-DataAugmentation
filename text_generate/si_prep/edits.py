@@ -5,6 +5,7 @@ Bộ này căn từng từ bằng difflib rồi gán mã theo kiểu ERRANT (M:/
 Độ chính xác thấp hơn ERRANT (không có POS tagger) — đủ để thống kê phân bố loại lỗi theo band.
 [BẢO TRÌ] Thêm/sửa luật phân loại trong classify().
 """
+import re
 from difflib import SequenceMatcher
 
 DET = {"a", "an", "the", "this", "that", "these", "those", "some", "any", "much", "many", "each", "every"}
@@ -44,11 +45,13 @@ def _same_base(a, b):
 
 
 IRREG = {}  # dạng quá khứ / phân từ → nguyên mẫu
-for base, *forms in [l.split() for l in """go went gone|be was were been|have had|do did done|buy bought|make made
+# Nhóm tách bằng "|" HOẶC xuống dòng (trước đây chỉ tách "|" nên "make made / get got gotten" bị gộp: got → make).
+# Bộ phân loại không đổi kết quả (hai dạng cùng gốc vẫn là cùng gốc), nhưng luật chèn lỗi 4b dùng bảng này.
+for base, *forms in [l.split() for l in re.split(r"\||\n", """go went gone|be was were been|have had|do did done|buy bought|make made
     get got gotten|take took taken|see saw seen|come came|know knew known|think thought|tell told|say said
     find found|give gave given|feel felt|leave left|meet met|pay paid|spend spent|keep kept|begin began begun
     become became|bring brought|write wrote written|read read|eat ate eaten|teach taught|learn learnt learned
-    grow grew grown|choose chose chosen|forget forgot forgotten|speak spoke spoken|travel travelled traveled""".split("|")]:
+    grow grew grown|choose chose chosen|forget forgot forgotten|speak spoke spoken|travel travelled traveled""")]:
     for f in forms:
         IRREG[f] = base
 
